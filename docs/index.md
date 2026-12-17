@@ -17,15 +17,15 @@
 The Bluebook® A Uniform System of Citation®</p>
 </div>
 
-# The Indigo Book { .sr-only }
+# Indigo Book 2.2
 
-A searchable, navigable edition of *The Indigo Book: A Manual of Legal Citation*. Use the search box above, or browse by Part in the sidebar.
+This Indigo Book (2.2) is a searchable, navigable edition of *The Indigo Book: A Manual of Legal Citation*. Use the search box above, or browse by Part in the sidebar. Created by Tanya Thomas, Librarian, Rasmussen University
 
 !!! note "Numbering differs from the published 2.0"
 
     A few rule numbers and cross-references were corrected in this edition. See [Corrections to the published 2.0](changes.md).
 
-## Manifest
+## Manifest for Indigo Book 2.0
 
 ### Status
 
@@ -51,7 +51,7 @@ Cite as: *The Indigo Book: A Manual of Legal Citation* (Christopher Sprigman & J
 
 ### Formats
 
-This document is available in HTML format.
+This document is available in HTML AND PDF formats.
 
 ------------------------------------------------------------------------
 
