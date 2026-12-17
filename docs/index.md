@@ -74,4 +74,3 @@ In that spirit, we hope you will take *The Indigo Book*, use it, enjoy it, and c
 
 Professor Jennifer Murphy Romig  
 Emory University School of Law
-
