@@ -6,9 +6,9 @@ The Uniform System of Citation has split into two main branches, with somewhat d
 
 ### R1.1 Standard Legal Documents { #r1-1 }
 
-> *The Indigo Book* states the rules and provides examples for standard legal documents. We define standard legal documents as documents created for practical law-related purposes such as court filings, legal memoranda, legal analysis, and other forms of legal information that require or benefit from a technically precise and commonly understood citation format. The legal citations for standard legal documents using *The Indigo Book* adhere to a generally consistent national standard.
+*The Indigo Book* states the rules and provides examples for standard legal documents. We define standard legal documents as documents created for practical law-related purposes such as court filings, legal memoranda, legal analysis, and other forms of legal information that require or benefit from a technically precise and commonly understood citation format. The legal citations for standard legal documents using *The Indigo Book* adhere to a generally consistent national standard.
 
-> Many state courts and local legal communities use citation formats that vary from this common standard, more so for state and local citations than for federal citations. [Table T3](tables/t3.md#t3) provides selective information on state variations. In customizing legal citations for a local audience, consult [Table T3](tables/t3.md#t3) as well as local court rules, customs, and expertise.
+Many state courts and local legal communities use citation formats that vary from this common standard, more so for state and local citations than for federal citations. [Table T3](tables/t3.md#t3) provides selective information on state variations. In customizing legal citations for a local audience, consult [Table T3](tables/t3.md#t3) as well as local court rules, customs, and expertise.
 
 ### R1.2 Academic Legal Documents { #r1-2 }
 
@@ -47,7 +47,8 @@ In the textual sentences of standard legal documents, also *italicize* the follo
 !!! example "Example"
 
 
-    As Adam Liptak reported in *The New York Times*, the Supreme Court sometimes corrects and modifies its opinions after their initial release. Adam Liptak, *Final Word on U.S. Law Isn’t: Supreme Court Keeps Editing*, N.Y. Times, May 25, 2014, at A1, <a href="https://www.nytimes.com/2014/05/25/us/final-word-on-us-law-isnt-supreme-court-keeps-editing.html" target="_blank">https://www.nytimes.com/2014/05/25/us/final-word-on-us-law-isnt-supreme-court-keeps-editing.html</a>.
+    As Adam Liptak reported in *The New York Times*, the Supreme Court sometimes corrects and modifies its opinions after their initial release. Adam Liptak, *Final Word on U.S. Law Isn’t: Supreme Court Keeps Editing*, N.Y. Times, May 25, 2014, at A1, <a href="https://www.nytimes.com/2014/05/25/us/final-word-on-us-law-isnt-supreme-court-keeps-editing.html" target="_blank"><u>https://www.nytimes.com/2014/05/25/us/final-word-on-us-law-isnt-supreme-court-keeps-editing.html</u></a>.
+
 
 
 
@@ -57,6 +58,7 @@ In the textual sentences of standard legal documents, also *italicize* the follo
     The typewriter was invented around the 1860s. The first edition of The Bluebook is from 1926. Typewriters of that era did not support italics or boldface. If you wanted to emphasize text, your sole option was to underline. Throughout The Indigo Book, you'll see us italicizing text rather than underlining, because that’s how we do it in the 21st Century. For an archaic look or where local court rules require, underlining is a good option. If you have a choice, we believe italics are easier to read and should be the preferred method.
 
     While we’re on the subject of formatting text, we also urge writers to format their quotations using all the benefits of modern word processing. Specifically, use well-formatted “smart quotes” (shown here) that curl around the quoted material, rather than "dumb quotes" (shown here) that are the same whether opening or closing a quote.
+
 
 
 
@@ -83,7 +85,7 @@ Citations in standard legal documents often follow complete text sentences.
 !!! example "Examples"
 
 
-    Under the due process requirement, there must be “some definite link, some minimum connection, between a state and the person, property or transaction it seeks to tax.” *Miller Bros. Co. v. Maryland,* 347 U.S. 340, 344-345 (1954).
+    Under the due process requirement, there must be “some definite link, some minimum connection, between a state and the person, property or transaction it seeks to tax.” *Miller Bros. Co. v. Maryland*, 347 U.S. 340, 344-345 (1954).
 
     Electronic signatures have the same legal effect as signatures signed with pen and ink. The Electronic Signatures in Global and National Commerce Act, 15 U.S.C. §§ 7001-7006.
 
@@ -104,23 +106,30 @@ Some citations in standard legal documents are placed as citation clauses within
 
 Separate citation clauses from the text with commas. Do not add additional capital letters beyond the required capitalization of the sources being cited.
 
-**Examples:**
+!!! example "Examples"
 
-Federal law attempts to address online privacy generally, 18 U.S.C. §§ 2510-2523, and children’s privacy specifically, 15 U.S.C. §§ 6501-6505.
 
-Although detailed regulations apply to children’s privacy online, 16 C.F.R. pt. 312, significant gaps remain in both federal and state law.
+    Federal law attempts to address online privacy generally, 18 U.S.C. §§ 2510-2523, and children’s privacy specifically, 15 U.S.C. §§ 6501-6505.
+
+    Although detailed regulations apply to children’s privacy online, 16 C.F.R. pt. 312, significant gaps remain in both federal and state law.
+
+
 
 ### R3.4 Citations Embedded in Sentences { #r3-4 }
 
 Citations can be embedded into the grammatical structure of a textual sentence in a variety of ways. Because citations embedded in sentences are read as part of the sentence’s grammatical flow, the rules for abbreviating case names are different and more restrictive than for citation sentences and clauses.
 
-**Examples:**
+!!! example "Examples"
 
-Since *Nelson v. Sears, Roebuck & Co.,* 312 U.S. 359, 366 (1941), the Court has eschewed the idea that a constitutional right could be grounded in “the practical opportunities for tax avoidance.
 
-In *Nelson v. Sears, Roebuck & Co.*, the Court first eschewed the idea that a constitutional right could be grounded in “the practical opportunities for tax avoidance.” 312 U.S. 359, 366 (1941),
+    Since *Nelson v. Sears, Roebuck & Co.,* 312 U.S. 359, 366 (1941), the Court has eschewed the idea that a constitutional right could be grounded in “the practical opportunities for tax avoidance.
 
-The Children’s Online Privacy Protection Act of 1998, 15 U.S.C. §§ 6501-6505 (“COPPA”), was the first federal law specifically protecting children under the age of 13.
+    In *Nelson v. Sears, Roebuck & Co.*, the Court first eschewed the idea that a constitutional right could be grounded in “the practical opportunities for tax avoidance.” 312 U.S. 359, 366 (1941),
+
+    The Children’s Online Privacy Protection Act of 1998, 15 U.S.C. §§ 6501-6505 (“COPPA”), was the first federal law specifically protecting children under the age of 13.
+
+
+
 
 !!! quote "Indigo Inkling"
 
@@ -130,6 +139,7 @@ The Children’s Online Privacy Protection Act of 1998, 15 U.S.C. §§ 6501-6505
     Some courts and lawyers are now producing standard legal documents using footnotes rather than in-text citations. Legal scholar, speaker, and advocate Bryan A. Garner is the best-known proponent of footnotes in standard legal documents, arguing that in-text citations interfere with textual flow and disguise bad writing. Others such as Professor Alexa Chew argue that in-text citations are superior because they integrate source information into the text, a process that can be accomplished with style and grace. The Indigo Book provides citation rules that can be used for either in-text or footnoted citations in standard legal documents.
 
     The original edition of *The Indigo Book* advised writers to use footnotes only when allowed by a court’s local rules. This remains good advice, although we note that some writers use footnotes when not expressly prohibited by a court’s local rules. [Rule R3](#r3) has been modified to more fully accommodate the writer’s discretion. As with many discretionary choices, writers should select an approach based on the document’s purpose, audience, and overall context.
+
 
 
 
@@ -168,9 +178,12 @@ In citation sentences, signals in the same category are listed within a single s
 
     Justice Scalia once noted that “the Constitution sometimes insulates the criminality of a few in order to protect the privacy of us all.” *Arizona v. Hicks*, 480 U.S. 321, 329 (1987). *But see* *Maryland v. King*, 569 U.S. 435, 462-463 (2013) (acknowledging the existence of “programmatic searches of either the public at large or a particular class of regulated but otherwise law-abiding citizens” such as motorist checkpoints).
 
-    In citation clauses, all signals (regardless of category) are listed within a single citation clause and separated by semicolons.
 
-    **Example:**
+
+In citation clauses, all signals (regardless of category) are listed within a single citation clause and separated by semicolons.
+
+!!! example "Example"
+
 
     Justice Scalia once noted that “the Constitution sometimes insulates the criminality of a few in order to protect the privacy of us all,” *Arizona v. Hicks*, 480 U.S. 321, 329 (1987); *see also Maryland v. King*, 569 U.S. 435, 481 (2013) (Scalia, J., dissenting) (“Solving unsolved crimes is a noble objective, but it occupies a lower place in the American pantheon of noble objectives than the protection of our people from suspicionless law-enforcement searches.”); and later applied that principle to limit police use of thermal imaging technology, *see Kyllo v. United States*, 389 U.S. 27 (2001); *cf. United States v. Jones*, 565 U.S. 400 (2012) (invalidating use of a GPS tracking device for long-term surveillance).
 
@@ -180,12 +193,14 @@ In citation sentences, signals in the same category are listed within a single s
 
 For the order of authorities cited after (and thus within each signal), order them in a helpful and logical manner, and use a semicolon in between each one.
 
+
 !!! quote "Indigo Inkling"
 
 
     String citations are not always desirable or appropriate, especially in standard legal documents. Judge Ruggero J. Aldisert of the Third Circuit describes string citations as “generally irritating and useless.” Alexa Chew, *Stylish Legal Citation*, 71 Ark. L. Rev. 823, 858 n. 214 (2019) (quoting Judge Aldisert in *Winning on Appeal: Better Briefs and Oral Arguments* 57 (2d ed. 2003). On the other hand, after a carefully crafted proposition drawn from several authorities, a string cite may be “the right tool for the job.” *Id.* at 859.
 
     When a string citation is appropriate, the writer must decide how to order the authorities in the string. In relatively recent years, academic legal documents have followed an elaborate hierarchy, which essentially consists of the following: constitutions before statutes, state statutes in alphabetical order by state, federal cases before state cases, legislative materials before regulatory materials, and all other primary materials, then followed by secondary materials. See *The Indigo Book: A Manual of Legal Citation* [Rule R10](#r10) (1st ed. 2016); *The Bluebook: A Uniform System of Citation* Rule 1.4 (20th ed. 2015). This hierarchy often does, in fact, provide the most logical order; it seems unwise to cite Wikipedia before the United States Constitution, for example. But this hierarchy may not always fit the situation. The Uniform System of Citation is evolving to encompass more flexibility and discretion in a few pockets here and there, such as the basic principle that authorities cited in a string within a single signal should be placed in a helpful and logical order.
+
 
 
 
@@ -219,30 +234,30 @@ The signal is left in lowercase at the beginning of a citation clause.
 
 A citation does not need an added signal if—
 
-- The source makes the same assertion as the sentence it is supporting.
+The source makes the same assertion as the sentence it is supporting.
 
 !!! example "Example"
 
 
-      To impose the death penalty on an individual who is criminally insane is unconstitutional. *Ford v. Wainwright*, 477 U.S. 399, 410 (1986).
+    To impose the death penalty on an individual who is criminally insane is unconstitutional. *Ford v. Wainwright*, 477 U.S. 399, 410 (1986).
 
 
 
-- The assertion is a direct quotation from the source.
-
-!!! example "Example"
-
-
-      States are prohibited from “inflicting the penalty of death upon a prisoner who is insane.” *Ford v. Wainwright*, 477 U.S. 399, 410 (1986).
-
-
-
-- The source is referred to in the assertion.
+The assertion is a direct quotation from the source.
 
 !!! example "Example"
 
 
-      In cases like *Roper*, *Atkins*, and *Ford*, the Supreme Court has established certain classes of individuals upon which the death penalty may not be imposed. *Roper v. Simmons*, 543 U.S. 551, 575 (2005); *Atkins v. Virginia*, 536 U.S. 304, 321 (2002); *Ford v. Wainwright*, 477 U.S. 399, 410 (1986).
+    States are prohibited from “inflicting the penalty of death upon a prisoner who is insane.” *Ford v. Wainwright*, 477 U.S. 399, 410 (1986).
+
+
+
+The source is referred to in the assertion.
+
+!!! example "Example"
+
+
+    In cases like *Roper*, *Atkins*, and *Ford*, the Supreme Court has established certain classes of individuals upon which the death penalty may not be imposed. *Roper v. Simmons*, 543 U.S. 551, 575 (2005); *Atkins v. Virginia*, 536 U.S. 304, 321 (2002); *Ford v. Wainwright*, 477 U.S. 399, 410 (1986).
 
 
 
@@ -305,13 +320,13 @@ Use *e.g.*, if the cited source is one of multiple sources to make the same asse
 
     Attorneys have an ethical duty of competence, but under Model Rule of Professional Conduct 1.1 comment 3, that duty may be relaxed in emergency situations. *Cf. Carter v. Reese*, 2016-Ohio-4559, 70 N.E.3d 478 (holding that Good Samaritan law protects from liability anyone giving medical or nonmedical emergency aid, not only healthcare workers providing medical aid).
 
-    Slayer statutes seek to eliminate any financial incentive to commit murder by prohibiting insurance proceeds to the killer. *E.g.*, Unif. Prob. Code § 2-803; *cf.* N.Y. Exec. Law § 632-a (2020) (seizing profits from publications by certain incarcerated felons).
 
 
+Slayer statutes seek to eliminate any financial incentive to commit murder by prohibiting insurance proceeds to the killer. *E.g.*, Unif. Prob. Code § 2-803; *cf.* N.Y. Exec. Law § 632-a (2020) (seizing profits from publications by certain incarcerated felons).
 
 #### R4.6.7 *See generally* { #r4-6-7 }
 
-> *See generally* is used for useful background material. It is recommended that you use a parenthetical with *see generally* in order to explain the authority’s relevance to the proposition.
+*See generally* is used for useful background material. It is recommended that you use a parenthetical with *see generally* in order to explain the authority’s relevance to the proposition.
 
 !!! example "Example"
 
@@ -339,12 +354,12 @@ Insert a comma before *with*. As with all citation sentences, insert a period to
 
 #### R4.8.1 *Contra* { #r4-8-1 }
 
-> *Contra* is used when a cited authority directly conflicts with the proposition it follows. *Contra* is the opposite signal to no signal.
+*Contra* is used when a cited authority directly conflicts with the proposition it follows. *Contra* is the opposite signal to no signal.
 
 !!! example "Examples"
 
 
-    *The Bluebook* efficiently formulates and expresses the rules of legal citation for a variety of audiences. David Ziff, *The Worst System of Citation Except for All the Others*, 66 J. Legal Educ. 668, 669 (2017) (reviewing *The Bluebook: A Uniform System of Citation* (Columbia L. Rev. Ass’n et al. eds., 20th ed. 2015) (“Perhaps *The Bluebook* survives because it’s not so terrible after all. Perhaps *The Bluebook* works quite well for the task it was designed to perform.”). *Contra* Richard A. Posner, *The Bluebook Blues*, 120 Yale L.J. 950, 951 (2011) (“It is a monstrous growth, remote from the functional need for legal citation forms, that serves obscure needs of the legal culture and its student subculture.”).
+    *The Bluebook* efficiently formulates and expresses the rules of legal citation for a variety of audiences. David Ziff, *The Worst System of Citation Except for All the Others*, 66 J. Legal Educ. 668, 669 (2017) (reviewing *The Bluebook: A Uniform System of Citation* (Columbia L. Rev. Ass’n et al. eds., 20th ed. 2015)) (“Perhaps *The Bluebook* survives because it’s not so terrible after all. Perhaps *The Bluebook* works quite well for the task it was designed to perform.”). *Contra* Richard A. Posner, *The Bluebook Blues*, 120 Yale L.J. 950, 951 (2011) (“It is a monstrous growth, remote from the functional need for legal citation forms, that serves obscure needs of the legal culture and its student subculture.”).
 
     *The Bluebook* is a “monstrous growth, remote from the functional need for legal citation forms.” Richard A. Posner, *The Bluebook Blues*, 120 Yale L.J. 950, 951 (2011). *Contra* David Ziff, *The Worst System of Citation Except for All the Others*, 66 J. Legal Educ. 668, 226 (2017) (reviewing *The Bluebook: A Uniform System of Citation* (Columbia L. Rev. Ass’n et al. eds., 20th ed. 2015)) (“Perhaps *The Bluebook* survives because it’s not so terrible after all. Perhaps *The Bluebook* works quite well for the task it was designed to perform.”).
 
@@ -354,13 +369,23 @@ Insert a comma before *with*. As with all citation sentences, insert a period to
 
 *But see* is used for authority that, while not directly contradicting the main proposition, nonetheless clearly opposes it. *But see* is the opposite signal to *see*.
 
-> **Example:** The Supreme Court noted in *Packingham v. North Carolina*, 137 S. Ct. 1730 (2017), that the internet functions as a public square. *But see* *Manhattan Cmty. Access Corp. v. Halleck*, 13o S. Ct. 1921 (2019) (holding that New York’s public access television channel is not a state actor bound by the First Amendment).
+!!! example "Example"
+
+
+    The Supreme Court noted in *Packingham v. North Carolina*, 582 U.S. 98 (2017), that the internet functions as a public square. *But see* *Manhattan Cmty. Access Corp. v. Halleck*, 139 S. Ct. 1921 (2019) (holding that New York’s public access television channel is not a state actor bound by the First Amendment).
+
+
 
 #### R4.8.3 *But cf.* { #r4-8-3 }
 
 Prepare yourself, and use this one sparingly: *But cf.* indicates that the cited source supports an assertion that is similar to the opposite of the main assertion. It follows that *But cf.* is the opposite signal to *cf.* indicating support by analogy. Always use a parenthetical with *but cf.* to explain the logical connection required for the argument. This is the weakest signal for contrary authority.
 
-> **Example:** The bar exam is the only professional-licensure exam that bears so little relationship to the education that precedes it or the professional work that follows it. *But cf.* Michael Riscica, *Why (Smart & Talented) People Fail the Architect Exam*, Architizer, https://architizer.com/blog/practice/details/5-reasons-why-smart-and-talented-people-fail-the-architect-exam/ (last visited June 1, 2021) (“There is no correlation between success in architecture school and success with completing the exam. In fact, I truly believe that the creativity that brought you success in architecture school will be your biggest handicap with studying for the \[architecture registration exam\].”)
+!!! example "Example"
+
+
+    The bar exam is the only professional-licensure exam that bears so little relationship to the education that precedes it or the professional work that follows it. *But cf.* Michael Riscica, *Why (Smart & Talented) People Fail the Architect Exam*, Architizer, https://architizer.com/blog/practice/details/5-reasons-why-smart-and-talented-people-fail-the-architect-exam/ (last visited June 1, 2021) (“There is no correlation between success in architecture school and success with completing the exam. In fact, I truly believe that the creativity that brought you success in architecture school will be your biggest handicap with studying for the \[architecture registration exam\].”)
+
+
 
 ## R5 Pages, Sections, Paragraphs, and Related Subdivisions { #r5 }
 
@@ -402,6 +427,7 @@ Refer to a span of pages with a hyphen (-), an en dash (–), or the word “to�
 
 
 
+
 !!! quote "Indigo Inkling"
 
 
@@ -412,6 +438,7 @@ Refer to a span of pages with a hyphen (-), an en dash (–), or the word “to�
     **En dashes** (longer than hyphens, shorter than em dashes) can be used for ranges of values (e.g., page ranges) and contrasting or connected pairs of words (e.g., Sarbanes–Oxley Act), especially in academic legal documents.
 
     **Em dashes** (longest in length) are used for inserting a break in a thought; isolating a concluding phrase; setting on a parenthetical explanation or amplification; and signaling a collection of ideas. Here’s one example: “When her new Volkswagen was finally delivered—nearly three months after it was ordered and following the revelation of VW's massive scheme of emissions control fraud—Alice decided she didn't want it.”
+
 
 
 
@@ -436,13 +463,17 @@ Cite a footnote on a page by providing the page, one space, the abbreviation “
 
 Cite a section with the section symbol (§) followed by a space and the section number.
 
-**Examples:**
+!!! example "Examples"
 
-21 U.S.C. § 343.
 
-21 C.F.R. § 164.150 (2020).
+    21 U.S.C. § 343.
 
-Restatement (Third) of Agency § 2.01 (Am. L. Inst. 2006).
+    21 C.F.R. § 164.150 (2020).
+
+    Restatement (Third) of Agency § 2.01 (Am. L. Inst. 2006).
+
+
+
 
 !!! quote "Indigo Inkling"
 
@@ -451,21 +482,25 @@ Restatement (Third) of Agency § 2.01 (Am. L. Inst. 2006).
 
 
 
+
 #### R5.2.2 Subsections { #r5-2-2 }
 
-Specifically cite a subsection using the punctuation in the original source, and using the original capitalization style. Do not remove or alter parentheses or hyphens or dashes in the original source’s citation.
+Specifically cite a subsection using the punctuation in the original source and the original capitalization style. Do not remove or alter parentheses or hyphens or dashes in the original source’s citation.
 
-**Examples:**
+!!! example "Examples"
 
-42 U.S.C. § 2000ff–5(a).
 
-42 U.S.C. § 2000ff–1(b)(2)(A).
+    42 U.S.C. § 2000ff–5(a).
 
-42 U.S.C. § 2000ff(2).
+    42 U.S.C. § 2000ff–1(b)(2)(A).
 
-Col. Rev. Stat. § 7-74-102(2)(b)(I) (2021).
+    42 U.S.C. § 2000ff(2).
 
-21 C.F.R. § 133.3 (2021).
+    Col. Rev. Stat. § 7-74-102(2)(b)(I) (2021).
+
+    21 C.F.R. § 133.3 (2021).
+
+
 
 #### R5.2.3 Spans of sections, subsections, and scattered subsections { #r5-2-3 }
 
@@ -551,20 +586,25 @@ In general, do not use *id.* if it causes confusion or does not save space. For 
 
 Apart from its use in selected legal citations, *supra* may also be used as an internal cross reference.
 
-!!! example "Examples"
+!!! example "Full citation"
 
-
-    **Full citation:**
 
     Anjali Vats, *The Color of Creatorship: Intellectual Property, Race, and the Making of Americans* (2020).
 
-    **Short citation in a standard legal document using in-text citations:**
+
+
+!!! example "Short citation in a standard legal document using in-text citations"
+
 
     Vats, *supra*, at 100.
 
-    **Short citation in an academic legal document with footnotes:**
+
+
+!!! example "Short citation in an academic legal document with footnotes"
+
 
     Vats, *supra* note 5, at 100.
+
 
 
 
@@ -574,6 +614,7 @@ Apart from its use in selected legal citations, *supra* may also be used as an i
     In academic legal documents using footnotes, a “preceding five” norm has developed wherein one may continue to use a short form citation as long as the full citation appears in one of the previous five footnotes.
 
     There has been some variation in the application of this rule; for example, some practitioners will continue to use the short form throughout an entire article or brief unless they need to use “*id.*” repeatedly, in which event they follow the “preceding five” rule to avoid potential ambiguity. However, none of these conventions are absolute. Short-citation forms should be used in a clear, consistent, and helpful manner.
+
 
 
 
@@ -600,7 +641,7 @@ Legal sources are often long and unwieldy. The tables at the back of *The Indigo
 
 Ordinal abbreviations are used for the court/year parenthetical in a case citation, the numerical designation of a Congress, a publication’s addition number, and other contexts. *See* [Rule R11](b-cases.md#r11) generally and [Table T1](tables/t1.md#t1) for the United States Courts of Appeals (i.e. the various federal circuit courts). In citations and in textual references, ordinal abbreviations do not use superscripts. In citations, abbreviations for “second” and “third” use ordinal style references 2d and 3d, respectively. Extrapolate to larger ordinal numbers ending in second or third, such as “twenty third” becoming “23d” in a citation.
 
-!!! example "Examples"
+!!! example "Correct"
 
 
     1st Dist.
@@ -613,7 +654,10 @@ Ordinal abbreviations are used for the court/year parenthetical in a case citati
 
     4th Cir.
 
-    **Incorrect:**
+
+
+!!! example "Incorrect"
+
 
     2nd, 2<sup>nd</sup>, 3rd, 3<sup>rd</sup>
 
@@ -658,21 +702,27 @@ When not providing a precise citation at all, but referring to a court in a text
 
 Quotations of 49 words or less should be designated with double quotation marks that open and close the quotation. Do not use quotation marks around block quotations (see [Rule R9](#r9) for block quotations.)
 
-**Examples:**
+!!! example "Examples"
 
-The Court of Appeals affirmed the dismissal of a consumer-deception claim against a legal publisher: “Under the circumstances, plaintiffs, or any reasonable consumer, could not have been materially misled to believe that defendant guaranteed Part III of the Tanbook was complete and accurate at any given time.”
 
-The court ruled that “a consumer acting reasonably under the circumstances here would not have believed that defendant represented that the section at issue, containing rent control statutes and regulations, was current and accurate for its one-year shelf life.”
+    The Court of Appeals affirmed the dismissal of a consumer-deception claim against a legal publisher: “Under the circumstances, plaintiffs, or any reasonable consumer, could not have been materially misled to believe that defendant guaranteed Part III of the Tanbook was complete and accurate at any given time.”
+
+    The court ruled that “a consumer acting reasonably under the circumstances here would not have believed that defendant represented that the section at issue, containing rent control statutes and regulations, was current and accurate for its one-year shelf life.”
+
+
 
 #### R8.1.2 Punctuation with quotations { #r8-1-2 }
 
 Punctuation that is part of the quoted text should appear inside the quotation marks. When the quotation is embedded into the sentence using a comma or a period added by the writer at the end of the quotation, that comma or period also appears inside the quotation marks (even though it is not part of the actual quoted text from the source). Punctuation added to a quotation anywhere other than at the end of the quoted material is an alteration that should be indicated with brackets.
 
-**Examples:**
+!!! example "Examples"
 
-Legal professionals are “merely a subclass of consumers.”
 
-> Given that legal professionals are “merely a subclass of consumers,” New York’s consumer deception law does apply to them.
+    Legal professionals are “merely a subclass of consumers.”
+
+    Given that legal professionals are “merely a subclass of consumers,” New York’s consumer deception law does apply to them.
+
+
 
 #### R8.1.3 Citation placement { #r8-1-3 }
 
@@ -683,7 +733,7 @@ Insert a citation sentence for the quoted material after the end of the sentence
 
     “\[A\]nnotations published by legislators alongside the statutory text fall within the work legislators perform in their capacity as legislators.” *Georgia v. Public.Resource.org*, 140 S. Ct. 1498, 1509 (2020).
 
-    The Supreme Court overruled prior precedent about online retailing in light of “the day-to-day functions of marketing and distribution in the modern economy,” *Wayfair* *v. South Dakota*, 138 S. Ct. 2080, 2094 (2018), but has not applied similar reasoning to jettison other precedent.
+    The Supreme Court overruled prior precedent about online retailing in light of “the day-to-day functions of marketing and distribution in the modern economy,” *Wayfair v. South Dakota*, 138 S. Ct. 2080, 2094 (2018), but has not applied similar reasoning to jettison other precedent.
 
 
 
@@ -713,7 +763,7 @@ To acknowledge a significant mistake in the original quotation, keep the problem
 
 #### R8.2.3 Substitution of letters or words { #r8-2-3 }
 
-Any substitutions into quoted material should be bracketed. This includes words which might add clarity and context, and changes to the capitalization of letters
+Any substitutions into quoted material should be bracketed. This includes words which might add clarity and context, and changes to the capitalization of letters.
 
 !!! example "Example"
 
@@ -748,20 +798,44 @@ When using a quotation within a quotation, you can either (1) attribute it to th
 
 #### R8.2.6 Unnecessary parentheticals { #r8-2-6 }
 
-The following should *not* be indicated in a parenthetical:
+The following should *not* be indicated in a parenthetical.
 
-- (emphasis in original)
+!!! example "Incorrect"
 
-<!-- -->
 
-- (citation omitted) or (footnote omitted)
+    (emphasis in original)
+
+    **Note:** No parenthetical is needed for a quotation that was copied verbatim, including italics or underlined emphasis, from the original source.
+
+
+
+!!! example "Incorrect"
+
+
+    (citation omitted) or (footnote omitted)
+
+    **Note:** No parenthetical is needed for a citation or footnote call number that follows the end of a sentence in the quoted text. Citations omitted from within a quoted sentence should, however, be indicated parenthetically.
+
+
+
 
 !!! quote "Indigo Inkling"
 
 
-    Dealing with quoted material can be minutely technical, as with parentheticals such as (citation omitted, internal quotation marks removed, and second emphasis omitted). To simplify and streamline citations and replace the granular detail of such parentheticals, attorney Jack Metzler has proposed and promoted a shorter parenthetical to handle such situations: (cleaned up). The parenthetical (cleaned up) after a quotation and citation indicates essentially that the writer has adjusted the citation’s mechanics to the situation and will not list and elaborate on each mechanical modification, but is indicating to the reader that small tweaks have been made for clarity and convenience.
+    Dealing with quoted material can be minutely technical, as with parentheticals such as (citation omitted, internal quotation marks removed, and second emphasis omitted). To simplify and streamline citations and replace the granular detail of such parentheticals, attorney Jack Metzler has proposed and promoted a shorter parenthetical to handle such situations: (cleaned up). The parenthetical (cleaned up) after a quotation and citation indicates essentially that the writer has adjusted the citation’s mechanics to the situation for clarity and convenience and will not list and elaborate on each mechanical modification.
 
-    The (cleaned up) parenthetical has not become part of the Uniform System of Citation—yet. It has, however, actually been used in thousands of federal and state judicial opinions. *See* Jack Metzler, *Cleaning Up Citations*, 18 J. App. Prac. & Process 142 (2017). The (cleaned up) approach is not without its critics, though, who argue that transparently meticulous care with quotations enhances the writer’s credibility and does not unduly distract readers. Writers will need to make individual decisions whether to consider (cleaned up), depending on their role and their audience. Apart from these individual decisions, the (cleaned up) parenthetical provides yet more evidence that legal citation can and does evolve not just through the periodic publication of citation rules but through practice and dialogue within the legal community.
+    The (cleaned up) parenthetical has not become part of the Uniform System of Citation—yet. It has, however, been used in thousands of federal and state judicial opinions. *See* Jack Metzler, *Cleaning Up Citations*, 18 J. App. Prac. & Process 142 (2017). A Supreme Court opinion by Justice Thomas used it for the first time there, in 2021. *Brownback v. King*, 141 S. Ct. 740, 748 (2021). Justice Thomas used the following language:
+
+    > Under that doctrine as it existed in 1946, a judgment is “on the merits” if the underlying decision “actually passes directly on the substance of a particular claim before the court.” *Id.*, at 501–502 (cleaned up).
+
+    The cited case is *Semtek Int'l Inc. v. Lockheed Martin Corp.*, 531 U.S. 497 (2001), and at the page cited, the original quote at pages 501-502 reads as follows:
+
+    > The original connotation of an “on the merits” adjudication is one that actually “pass\[es\] directly on the substance of \[a particular\] claim” before the court. Restatement § 19, Comment *a,* at 161.
+
+    Thus, Justice Thomas’s use of (cleaned up) indicated that the quoted material contained additional unnecessary mechanics. In the original material from *Semtek*, those mechanics included various segmented quotations, bracketed alterations, and a citation to the Restatement (Second) of Judgments (1980).
+
+    The (cleaned up) approach is not without its critics, though, who argue that transparently meticulous care with quotations enhances the writer’s credibility and does not unduly distract readers. Writers will need to make individual decisions whether to consider (cleaned up), depending on their role and their audience. *See, e.g.*, Shams Hirji, *A Brief History and Status of (Cleaned Up) in the Sixth Circuit*, Sixth Circuit Appellate Blog (December 19, 2022), <a href="https://www.sixthcircuitappellateblog.com/uncategorized/a-brief-history-and-status-of-cleaned-up-in-the-sixth-circuit/" target="_blank">https://www.sixthcircuitappellateblog.com/uncategorized/a-brief-history-and-status-of-cleaned-up-in-the-sixth-circuit/</a> But broadly, the (cleaned up) parenthetical provides yet more evidence that legal citation evolves not only through the periodic publication of citation rules, but also through practice and dialogue within the legal community.
+
 
 
 
@@ -843,6 +917,7 @@ When omitting material following a final punctuation mark, do not use an ellipsi
 
 
 
+
 !!! quote "Indigo Inkling"
 
 
@@ -852,20 +927,21 @@ When omitting material following a final punctuation mark, do not use an ellipsi
 
 
 
+
 ## R9 Block Quotations { #r9 }
 
 ### R9.1 Basic Form of a Block Quotation { #r9-1 }
 
-> Set off quotations consisting of 50+ words into a block quotation, followed by the citation if not apparent from the introduction to the block quotation:
+Set off quotations consisting of 50+ words into a block quotation, followed by the citation if not apparent from the introduction to the block quotation:
 
 !!! example "Example"
 
 
     Georgia minimizes the OCGA annotations as non-binding and non-authoritative, but that description undersells their practical significance. Imagine a Georgia citizen interested in learning his legal rights and duties. If he reads the economy-class version of the Georgia Code available online, he will see laws requiring political candidates to pay hefty qualification fees (with no indigency exception), criminalizing broad categories of consensual sexual conduct, and exempting certain key evidence in criminal trials from standard evidentiary limitations—with no hint that important aspects of those laws have been held unconstitutional by the Georgia Supreme Court. See OCGA §§ 21-2-131, 16-6-2, 16-6-18, 16-15-9 (available at www.legis.ga.gov). Meanwhile, first-class readers with access to the annotations will be assured that these laws are, in crucial respects, unenforceable relics that the legislature has not bothered to narrow or repeal. See §§ 21-2-131, 16-6-2, 16-6-18, 16-15-9 (available at https://store.lexisnexis.com/products/official-code-of-georgia-annotated-skuSKU6647 for \$412.00).
 
-    *Georgia v. Public.Resource.org*, 140 S. Ct. 1498, 1512 (2020).
 
 
+*Georgia v. Public.Resource.org*, 140 S. Ct. 1498, 1512 (2020).
 
 ### R9.2 Formatting of Block Quotations { #r9-2 }
 

@@ -25,11 +25,11 @@ This Indigo Book (2.2) is a searchable, navigable edition of *The Indigo Book: A
 
     A few rule numbers and cross-references were corrected in this edition. See [Corrections to the published 2.0](changes.md).
 
-## Manifest for Indigo Book 2.0
+## Manifest for Indigo Book 2.0 (with 2023 updates)
 
 ### Status
 
-This document, published on August 31, 2023, is the 2023 update of Indigo Book 2.0, which was first released in beta form on September 9, 2021; and then in final form on August 21, 2022. Errors and omissions may be sent to <jromig@emory.edu>.
+This document, published on August 21, 2023, is the 2023 update of Indigo Book 2.0, which was first released in beta form on September 9, 2021; and then in final form on August 21, 2022. Errors and omissions may be sent to <jromig@emory.edu>.
 
 ### Publisher and License
 
@@ -47,7 +47,7 @@ The cover art is courtesy of the Library of Congress <a href="http://www.loc.gov
 
 ### Attribution
 
-Cite as: The Indigo Book: A Manual of Legal Citation (Christopher Sprigman & Jennifer Romig et al. eds., Public.Resource.Org 2d ed. 2021). Where relevant, the citation may also indicate that this is the 2023 update of the Second Edition.
+Cite as: *The Indigo Book: A Manual of Legal Citation* (Christopher Sprigman & Jennifer Romig et al. eds., Public.Resource.Org 2d ed. 2021). Where relevant, the citation may also indicate that this is the 2023 update of the Second Edition.
 
 ### Formats
 

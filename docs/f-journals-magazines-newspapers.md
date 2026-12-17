@@ -12,9 +12,12 @@ Citations to consecutively paginated journals (that is, journals in which page n
 
 Follow [Rule R30.2](#r30-2) below for author name rules and [Rule R30.3](#r30-3) for abbreviating the name of the publication.
 
-**Example:**
+!!! example "Example"
 
-Liz Brown, *Bridging the Gap: Improving Intellectual Property Protection for the Look and Feel of Websites*, 3 N.Y.U. J. Intell. Prop. & Ent. L. 310, 351 (2014).
+
+    Liz Brown, *Bridging the Gap: Improving Intellectual Property Protection for the Look and Feel of Websites*, 3 N.Y.U. J. Intell. Prop. & Ent. L. 310, 351 (2014).
+
+
 
 #### R30.1.2 Journals and magazines with standard pagination { #r30-1-2 }
 
@@ -22,17 +25,23 @@ Citations to journals and magazines with standard pagination (that is, where pag
 
 \<Author’s Name(s)\>, \<Italicized Title of the Article\>, \<Name of Publication, abbreviated\>, \<full date of publication\>, at \<page number of first page of article cited\>.
 
-**Example:**
+!!! example "Example"
 
-Jack Dickey, *The Power of Taylor Swift*, Time, Nov. 24, 2014, at 13.
+
+    Jack Dickey, *The Power of Taylor Swift*, Time, Nov. 24, 2014, at 13.
+
+
 
 #### R30.1.3 Pincites with standard pagination { #r30-1-3 }
 
 A pincite to a specific page may be added after the page number of the article’s first page, in the following form: , \<pincite\>.
 
-**Example:**
+!!! example "Example"
 
-Jack Dickey, *The Power of Taylor Swift*, Time, Nov. 24, 2014, at 13, 17.
+
+    Jack Dickey, *The Power of Taylor Swift*, Time, Nov. 24, 2014, at 13, 17.
+
+
 
 #### R30.1.4 Student-written material in law journals { #r30-1-4 }
 
@@ -40,18 +49,23 @@ Citations to material written by students in law journals such as comments and n
 
 \<Author’s Name(s), if signed with more than initials\>, \<Designation of Piece\>, \<Italicized Title of the Article\>, \<volume number, if applicable\> \<Name of Publication, abbreviated\> \<page number of first page of article cited\>, \<pincite, if citing to specific point\> \<(year published)\>.
 
-**Examples:**
+!!! example "Examples"
 
-Amanda Levendowski, Note, *Using Copyright to Combat Revenge Porn*, 3 N.Y.U. J. Intell. Prop. & Ent. L. 422 (2014).
 
-Victoria Nemiah, Note, *License and Registration, Please: Using Copyright “Conditions” To Protect Free/Open Source Software*, 3 N.Y.U. J. Intell. Prop. & Ent. L. 358, 361 (2014).
+    Amanda Levendowski, Note, *Using Copyright to Combat Revenge Porn*, 3 N.Y.U. J. Intell. Prop. & Ent. L. 422 (2014).
 
-Comment, *Law and Lawns: Mandatory Water Restrictions and Substantive Due Process*, 7 Calif. L. Rev. 138 (1972).
+    Victoria Nemiah, Note, *License and Registration, Please: Using Copyright “Conditions” To Protect Free/Open Source Software*, 3 N.Y.U. J. Intell. Prop. & Ent. L. 358, 361 (2014).
+
+    Comment, *Law and Lawns: Mandatory Water Restrictions and Substantive Due Process*, 7 Calif. L. Rev. 138 (1972).
+
+
+
 
 !!! quote "Indigo Inkling"
 
 
     Many sources such as newspapers and magazines are available both in a traditional hard-copy publication and an online format. Although the online site is almost certainly easier to find and read, traditional legal citation prioritizes the hard-copy publication for law reviews, magazines, and similar periodical sources. Newspapers are treated differently as shown in [Rule R30.4](#r30-4).
+
 
 
 
@@ -85,13 +99,16 @@ For journals not listed in the tables, streamline the journal title with these g
 
 Use discretion to format a journal title differently when the journal identifies its own abbreviated title differently, particularly for legal journals (as opposed to those from other disciplines using other citation conventions).
 
-**Examples:**
+!!! example "Examples"
 
-“Sociological Journal of Law” becomes “Socio. J. Law”
 
-“Law Journal on the Litigation World” becomes “L.J. on Litig. World”
+    “Sociological Journal of Law” becomes “Socio. J. Law”
 
-“Journal at Legal Crossroads” becomes “J. Legal Crossroads”
+    “Law Journal on the Litigation World” becomes “L.J. on Litig. World”
+
+    “Journal at Legal Crossroads” becomes “J. Legal Crossroads”
+
+
 
 #### R30.3.3 Online supplements { #r30-3-3 }
 
@@ -109,19 +126,25 @@ Citations to newspaper articles traditionally required the print-based citation,
 
 Citations to **newspaper articles** take the following form: \<Author’s Name(s), if signed\>, \<Italicized Title of the Article\>, \<Name of Publication, abbreviated\>, \<full date of publication\>, at \<number of first page of article\>. Add a designation after the author’s name such as “editorial,” where appropriate.
 
-**Examples:**
+!!! example "Examples"
 
-Charlie Savage, *U.N. Commission Presses U.S. on Torture*, N.Y. Times, Nov. 14, 2014, at A6.
 
-Vikas Bajaj, Editorial, *Rules for the Marijuana Market*, N.Y. Times, Aug. 5, 2014, at A20.
+    Charlie Savage, *U.N. Commission Presses U.S. on Torture*, N.Y. Times, Nov. 14, 2014, at A6.
+
+    Vikas Bajaj, Editorial, *Rules for the Marijuana Market*, N.Y. Times, Aug. 5, 2014, at A20.
+
+
 
 #### R30.4.2 Citation to newspaper article online { #r30-4-2 }
 
-**Examples:**
+!!! example "Examples"
 
-Charlie Savage, *U.N. Commission Presses U.S. on Torture*, N.Y. Times (Nov. 14, 2014), https://www.nytimes.com/2014/11/14/world/europe/un-commission-presses-us-on-torture.html.
 
-Vikas Bajaj, Editorial *Rules for the Marijuana Market*, N.Y. Times (Aug. 5, 2014), https://www.nytimes.com/2014/08/05/opinion/high-time-rules-for-the-marijuana-market.html.
+    Charlie Savage, *U.N. Commission Presses U.S. on Torture*, N.Y. Times (Nov. 14, 2014), https://www.nytimes.com/2014/11/14/world/europe/un-commission-presses-us-on-torture.html.
+
+    Vikas Bajaj, Editorial, *Rules for the Marijuana Market*, N.Y. Times (Aug. 5, 2014), https://www.nytimes.com/2014/08/05/opinion/high-time-rules-for-the-marijuana-market.html.
+
+
 
 ## R31 Short Form Citation for Journals, Magazines & Newspaper Articles { #r31 }
 
@@ -135,10 +158,16 @@ Use “*id.*” when referring to the source cited in the immediately preceding 
 
 Use “*supra*” when you’ve used the full citation before, but it’s not right next to the sentence you will provide the citation for now. Use a shortened title if you cite to multiple sources from the same author. Where a source has more than two authors, short citation forms using *supra* may use the first-named author and “et al.” to refer to other named authors, regardless of whether the first full citation has done so. You may retain all the authors if desired for giving credit.
 
-**Example (in-text citation):**
+!!! example "Example (in-text citation)"
 
-Robbins, *Painting with Print, supra*, at 112.
 
-**Example (footnote):**
+    Robbins, *Painting with Print, supra*, at 112.
 
-Baumeister et al., *Bad Is Stronger than Good*, *supra* note 5, at 325.
+
+
+!!! example "Example (footnote)"
+
+
+    Baumeister et al., *Bad Is Stronger than Good*, *supra* note 5, at 325.
+
+

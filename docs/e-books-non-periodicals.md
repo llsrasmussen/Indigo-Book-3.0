@@ -11,15 +11,18 @@ A full citation to a book or other non-periodical is made up of the following el
 - Title of the Publication
 - Parenthetically, edition and editor information, if applicable; and year
 
-**Examples:**
+!!! example "Examples"
 
-1 Melville B. Nimmer & David Nimmer, *Nimmer on Copyright* § 1.01\[B\]\[1\]\[a\] at 1–14–15 (2019).
 
-Matthew Reidsma, *Masked by Trust: Bias in Library Discovery* (2019).
+    1 Melville B. Nimmer & David Nimmer, *Nimmer on Copyright* § 1.01\[B\]\[1\]\[a\] at 1–14–15 (2019).
 
-*Lawyers in Practice: Ethical Decision Making in Context* (Leslie C. Levin & Lynn Mather eds., 2012).
+    Matthew Reidsma, *Masked by Trust: Bias in Library Discovery* (2019).
 
-Joseph Williams & Joseph Bizup, *Style: Ten Lessons in Clarity and Grace* (12th ed. 2016).
+    *Lawyers in Practice: Ethical Decision Making in Context* (Leslie C. Levin & Lynn Mather eds., 2012).
+
+    Joseph Williams & Joseph Bizup, *Style: Ten Lessons in Clarity and Grace* (12th ed. 2016).
+
+
 
 ### R28.2 Author Name or Names { #r28-2 }
 
@@ -33,12 +36,14 @@ In general, list the names of the authors as listed on the publication, such as 
 
 For two authors, list them in the same order as on the publication separated by “&.” For more than two authors, you may list all of the authors with “&” before the last. Or you may use “et al.” after the first-named author.
 
+
 !!! quote "Indigo Inkling"
 
 
     The “et al.” option for books and law review articles with multiple authors may be a space-saving option, but it may also effectively erase the contribution of co-authors other than the first-named. This citation erasure may occur qualitatively (in how the article is remembered) and/or quantitatively (in various empirical citation rankings). University of Pennsylvania Law School professor Dave Hoffman has argued that all authors should be included in the full citation, and indeed a number of law reviews have rejected the et al. option. Professor Hoffman calls this approach the “Fair Citation Rule. ”
 
     Short-forms for books and law review articles may be based on just the first-named author, an approach consistent with the spirit of efficient short-form citations. But the Fair Citation Rule can be followed in short citations as well, an approach that is less efficient but more representative of the work.
+
 
 
 
@@ -68,11 +73,14 @@ The full citation to a book publication has up to four elements in the required 
 
 If listing an editor or a translator, then follow the name with the designation “ed.,” or “trans.,” respectively. Do not place a comma before the designation of ed. or trans., but do include a comma after that designation and before the year of publication.
 
-**Examples:**
+!!! example "Examples"
 
-Gabriel García Márquez, *One Hundred Years of Solitude* (Gregory Rabassa trans., Harper & Row 2003) (1967).
 
-Roger Angell, *This Old Man*, in *The Best American Essays 2015* (Ariel Levy & Robert Atwan eds., 2015).
+    Gabriel García Márquez, *One Hundred Years of Solitude* (Gregory Rabassa trans., Harper & Row 2003) (1967).
+
+    Roger Angell, *This Old Man*, in *The Best American Essays* 2015 (Ariel Levy & Robert Atwan eds., 2015).
+
+
 
 ## R29 Short Form Citation for Books & Non-Periodicals { #r29 }
 
@@ -91,6 +99,8 @@ The short form *supra* can be used in references to an earlier-cited work where 
 - the author’s last name
 - an unitalicized comma followed by italicized *supra* and followed by another unitalicized comma
 - the word “at” and the specific page being pincited.
+
+  
 
 **Examples:**
 

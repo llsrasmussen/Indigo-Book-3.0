@@ -1,5 +1,6 @@
 # D. COURT & LITIGATION DOCUMENTS { #d-court-and-litigation-documents }
 
+
 !!! quote "Indigo Inkling"
 
 
@@ -9,13 +10,14 @@
 
     Briefing in the context of the litigation:
 
-    (ECF No. 45 at PageID 478, n. 1).
+    > (ECF No. 45 at PageID 478, n. 1).
 
     Citation in public contexts outside the litigation:
 
-    *McKinney v. Starbucks Corp.*, No. 2:22-cv-02292, *Order Denying in Part and Granting in Part Motion of Workers United to Intervene or, in the Alternative, to Participate as Amicus Curiae,* at 2, n. 1 (W.D. Tenn. May 10, 2022).
+    > *McKinney v. Starbucks Corp.*, No. 2:22-cv-02292, *Order Denying in Part and Granting in Part Motion of Workers United to Intervene or, in the Alternative, to Participate as Amicus Curiae,* at 2, n. 1 (W.D. Tenn. May 10, 2022).
 
     ECF and Page ID page citations vary court by court, and full coverage of the Case Management/Electronic Case Files system and PACER is beyond the scope of *The Indigo Book.* We note our support for open-access initiatives such as RECAP, which is a searchable online archive, browser extension, and email alert capturing utility made available by the Free Law Project and Center for Information Technology Policy at Princeton.
+
 
 
 
@@ -29,19 +31,22 @@ In federal court, court and litigation documents must be filed with the federal 
 
 Consult the document abbreviations in [Table T18](tables/t18.md#t18). Follow it in the absence of more specific rules or guidance from local rules. When abbreviating document names, other abbreviations may be employed for long words (typically seven or more letters) if clear and helpful to the reader. Always abbreviate an official record, such as the appellate record, to “R.” Do not abbreviate if the abbreviation would confuse the reader.
 
-**Examples:**
+!!! example "Examples"
 
-Compl. for Copyright Infringement ¶ 11.
 
-Def.’s Second Am. Answer ¶ 28.
+    Compl. for Copyright Infringement ¶ 11.
 
-Jones Dep. 8:24-9:5.
+    Def.’s Second Am. Answer ¶ 28.
 
-Def. Acme’s Resp. to Pl. Morrison’s Req. for Admis. No. 2.A.
+    Jones Dep. 8:24-9:5.
 
-R. at 22.
+    Def. Acme’s Resp. to Pl. Morrison’s Req. for Admis. No. 2.A.
 
-J.A. at 137.
+    R. at 22.
+
+    J.A. at 137.
+
+
 
 ### R24.2 Pincites to Page, Page and Line, or Paragraph { #r24-2 }
 
@@ -51,67 +56,88 @@ For court and litigation documents other than an appellate record, provide the e
 
 Generally cite the appellate record with an “at.” Record citations also sometimes omit the “at” to save on a word count. Most importantly, be accurate and be internally consistent.
 
-**Examples:**
+!!! example "Examples"
 
-R. at 2.
 
-R. 2.
+    R. at 2.
+
+    R. 2.
+
+
 
 #### R24.2.2 Page and line pincites { #r24-2-2 }
 
 Use a colon to separate page and line.
 
-**Example:**
+!!! example "Example"
 
-Smith Dep. 5:21–6:10.
+
+    Smith Dep. 5:21–6:10.
+
+
 
 #### R24.2.3 Commas { #r24-2-3 }
 
 Use commas if necessary to avoid confusion. When abbreviating both a document name and an exhibit to that document, add a comma after the Exhibit reference before the pincite.
 
-**Example:**
+!!! example "Example"
 
-Smith Dep. Ex. 12, at 3.
+
+    Smith Dep. Ex. 12, at 3.
+
+
 
 ### R24.3 Date of Document { #r24-3 }
 
 Include the date of the document if the date is particularly relevant or if omitting the date could cause confusion.
 
-**Examples:**
+!!! example "Examples"
 
-Miller Aff. ¶ 8, Jan. 12, 2015.
 
-Pl.’s Br. 4–5, May 7, 2014.
+    Miller Aff. ¶ 8, Jan. 12, 2015.
 
-Trial Tr. vol. 3, 45, Mar. 5, 2015.
+    Pl.’s Br. 4–5, May 7, 2014.
+
+    Trial Tr. vol. 3, 45, Mar. 5, 2015.
+
+
 
 ### R24.4 Electronic Case Filing Number { #r24-4 }
 
 Include an ECF number whenever a document has been filed electronically. Find the ECF number on PACER, a federal case management system that assigns each case document a document number. Use the page number on the original document, not the Page ID reference added by the ECF system upon filing, except in citations provided to a court where applicable court rules require using the ECF’s Page ID reference.
 
-**Examples:**
+!!! example "Examples"
 
-Pl.’s Compl. ¶ 12, ECF No. 147.
 
-Sanchez Dep. 1:1–2, Jan. 3, 2005, ECF No. 8.
+    Pl.’s Compl. ¶ 12, ECF No. 147.
 
-**Example where Page ID required:**
+    Sanchez Dep. 1:1–2, Jan. 3, 2005, ECF No. 8.
 
-(Petition for Temporary Injunction Pursuant to Section 10(j) of the National Labor Relations Act ¶ 6, ECF No. 1 at Page ID 3-6.)
+
+
+!!! example "Example where Page ID required"
+
+
+    (Petition for Temporary Injunction Pursuant to Section 10(j) of the National Labor Relations Act ¶ 6, ECF No. 1 at Page ID 3-6.)
+
+
 
 ### R24.5 Parentheses or Brackets { #r24-5 }
 
-Citations to court or litigation documents may stand alone as citation sentences or clauses, or may be enclosed in parentheses or brackets. If using parenthesis or brackets, place the period outside the closing parenthesis or closing bracket. As with all types of citations, following applicable court rules and maintaining internal consistency in a document are crucial.
+Citations to court or litigation documents may stand alone as citation sentences or clauses or may be enclosed in parentheses or brackets. If using parenthesis or brackets, place the period outside the closing parenthesis or closing bracket. As with all types of citations, following applicable court rules and maintaining internal consistency in a document are crucial.
 
-**Examples:**
+!!! example "Examples"
 
-J.A. at 182.
 
-R. 24.
+    J.A. at 182.
 
-(Resp. Br. 18).
+    R. 24.
 
-\[R. at 7\].
+    (Resp. Br. 18).
+
+    \[R. at 7\].
+
+
 
 ## R25 Court or Litigation Documents from Other Cases { #r25 }
 
@@ -119,17 +145,20 @@ Dockets and litigation documents are widely available now in commercial database
 
 ### R25.1 General Format in Published Cases { #r25-1 }
 
-After citing to the document according to [Rule R24](#r24) above, add the full citation for the case where it comes from, and the case docket number in parentheses. An additional citation to a commercial database may be added (optional).
+After citing to the document according to Rule [R24](#r24) above, add the full citation for the case where it comes from, and the case docket number in parentheses. An additional citation to a commercial database may be added (optional).
 
 \<Name of document\> \<pincite\> , \<Citation to case in which document was filed\> (\<docket number in parenthesis\>), \<optional commercial database identifier or webpage URL\>.
 
-**Example:**
+!!! example "Example"
 
-Compl. 5, *Parsell v. Shell Oil Co.*, 421 F. Supp. 1275 (D. Conn. 1976) (Civ. No. B-700).
 
-Pl.’s Resp. to Defs.’ Mot. for Summ. J. 14, *Martinez-Mendoza* *v. Champion Int’l Corp.*, 340 F.3d 1200 (11th Cir. 2003) (No. 06-19139).
+    Compl. 5, *Parsell v. Shell Oil Co.*, 421 F. Supp. 1275 (D. Conn. 1976) (Civ. No. B-700).
 
-Brief for Brendan Keefe in His Official Capacity as Investigative Reporter for 11Alive Atlanta, and WXIA-TV as Amici Curiae in Support of Respondent, *Georgia v. Public.Resource.org, Inc.*, 140 S. Ct. 1498 (2020) (No. 18-1150), 2019 WL 5391110.
+    Pl.’s Resp. to Defs.’ Mot. for Summ. J. 14, *Martinez-Mendoza* *v. Champion Int’l Corp.*, 340 F.3d 1200 (11th Cir. 2003) (No. 06-19139).
+
+    Brief for Brendan Keefe in His Official Capacity as Investigative Reporter for 11Alive Atlanta, and WXIA-TV as Amici Curiae in Support of Respondent, *Georgia v. Public.Resource.org, Inc.*, 140 S. Ct. 1498 (2020) (No. 18-1150), 2019 WL 5391110.
+
+
 
 ### R25.2 Pending or Undecided Cases { #r25-2 }
 
@@ -137,21 +166,27 @@ If there has been no decision in the case you’re citing, then provide the name
 
 \<Name of document\> \<pincite\>, \<Name of case\>, \<docket number\>, (\<exact date of document being cited\>) \<optional commercial database identifier or webpage URL\>.
 
-**Examples:**
+!!! example "Examples"
 
-Compl. ¶ 2, *Jones v. Smith*, No. 09-230 (9th Cir. Apr. 17, 2015), ECF No. 2.
 
-Pet. for Writ of Cert. at 6, *Crowe v. Ore. St. Bar*, No. 20-1678 (May 27, 2021), https://www.scotusblog.com/case-files/cases/crowe-v-oregon-state-bar/.
+    Compl. ¶ 2, *Jones v. Smith*, No. 09-230 (9th Cir. Apr. 17, 2015), ECF No. 2.
+
+    Pet. for Writ of Cert. at 6, *Crowe v. Ore. St. Bar*, No. 20-1678 (May 27, 2021), https://www.scotusblog.com/case-files/cases/crowe-v-oregon-state-bar/.
+
+
 
 ### R25.3 Oral Argument Audio and Transcripts { #r25-3 }
 
 Provide the title indicating Oral Argument for an audio citation and Transcript for a transcript citation. Pincite to the minute or page. Provide the case name, citation of the case, and the year parenthetically.
 
-**Examples:**
+!!! example "Examples"
 
-Oral Argument at 32:50, *Georgia v. Public.Resource.org*, 140 S. Ct. 1498 (2020) (No. 18-1150), https://www.oyez.org/cases/2019/18-1150.
 
-Transcript of Oral Argument at 5, *Ramos v. Louisiana*, 140 S. Ct. 1390 (2020) (No. 18-5924), https://www.supremecourt.gov/oral_arguments/argument_transcripts/2019/18-5924_4gcj.pdf.
+    Oral Argument at 32:50, *Georgia v. Public.Resource.org*, 140 S. Ct. 1498 (2020) (No. 18-1150), https://www.oyez.org/cases/2019/18-1150.
+
+    Transcript of Oral Argument at 5, *Ramos v. Louisiana*, 140 S. Ct. 1390 (2020) (No. 18-5924), https://www.supremecourt.gov/oral_arguments/argument_transcripts/2019/18-5924_4gcj.pdf.
+
+
 
 ## R26 Short Form Citation for Court and Litigation Documents { #r26 }
 
@@ -174,37 +209,49 @@ Capitalize “Court” in each of the following situations:
 - Referring to or addressing the court receiving the document you are submitting
 - Naming the court in full
 
-**Examples:**
+!!! example "Examples"
 
-The Court held that the Official Code of Georgia Annotated is a government edict that cannot be copyrighted by the State of Georgia.
 
-The U.S. Court of Federal Claims held jurisdiction.
+    The Court held that the Official Code of Georgia Annotated is a government edict that cannot be copyrighted by the State of Georgia.
 
-The *Aalmuhammed* court explained that the word author “is traditionally used to mean the originator or the person who causes something to come into being.”
+    The U.S. Court of Federal Claims held jurisdiction.
 
-This Court is being asked to expand the definition of “author” far beyond the statutory text.
+    The *Aalmuhammed* court explained that the word author “is traditionally used to mean the originator or the person who causes something to come into being.”
+
+    This Court is being asked to expand the definition of “author” far beyond the statutory text.
+
+
 
 ### R27.2 Party Designations in a Litigation { #r27-2 }
 
 Capitalize “Plaintiff,” “Defendant,” “Appellant” and “Appellee,” unless you are referring to parties from other litigation.
 
-**Example (in the case involving this plaintiff as a party):**
+!!! example "Example (in the case involving this plaintiff as a party)"
 
-The Plaintiff does not have a cognizable copyright interest in her acting performance.
 
-**Example (referring to a different litigation):**
+    The Plaintiff does not have a cognizable copyright interest in her acting performance.
 
-In *Bobbs-Merrill*, the plaintiff-copyright owner sold its book with a printed notice announcing that any retailer who sold the book for less than one dollar was liable for copyright infringement.
+
+
+!!! example "Example (referring to a different litigation)"
+
+
+    In *Bobbs-Merrill*, the plaintiff-copyright owner sold its book with a printed notice announcing that any retailer who sold the book for less than one dollar was liable for copyright infringement.
+
+
 
 ### R27.3 Titles of Court Documents { #r27-3 }
 
 In litigation filings, use the capitalized and unabbreviated title of any litigation document in that case, when referring to it in full in a textual sentence. A litigation document may also be referred to in a citation sentence in a full or short form, in which case it should be capitalized but abbreviated.
 
-**Example:**
+!!! example "Example"
 
-The Plaintiff’s Motion for Reconsideration should be denied.
 
-Pl.’s Mot. Recons. at 4.
+    The Plaintiff’s Motion for Reconsideration should be denied.
+
+    Pl.’s Mot. Recons. at 4.
+
+
 
 ### R27.4 Types of Documents Not Capitalized { #r27-4 }
 
