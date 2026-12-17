@@ -51,7 +51,7 @@ Cite as: *The Indigo Book: A Manual of Legal Citation* (Christopher Sprigman & J
 
 ### Formats
 
-This document is available in HTML AND PDF formats.
+This document is available in HTML format.
 
 ------------------------------------------------------------------------
 
