@@ -55,7 +55,9 @@ def pandoc_md(html):
     )
     if r.returncode != 0:
         sys.exit("pandoc failed: " + r.stderr)
-    return r.stdout
+    # The 2023 update wraps many rules in plain <div>s. Leftover raw <div> lines would make
+    # MkDocs skip the Markdown inside them (callouts, links, italics), so drop them.
+    return re.sub(r"(?m)^[ \t]*</?div>[ \t]*\n?", "", r.stdout)
 
 
 def prepare_headings(container, seen_ids, warnings):
@@ -143,8 +145,31 @@ def mark_inklings(soup):
         box.unwrap()
 
 
+def mark_example_boxes(soup):
+    """2023 update (2.3) marks examples as <div class="example-box"> with an
+    <p class="example-title"> and one or more <p class="example">."""
+    for box in list(soup.find_all("div", class_="example-box")):
+        title_el = box.find("p", class_="example-title")
+        body = box.find_all("p", class_="example")
+        title = re.sub(r"\s+", " ", title_el.get_text(" ", strip=True)).strip() if title_el else "Example"
+        title = re.sub(r"\s*:\s*$", "", title) or "Example"
+        if not body:                       # label only; a table or list follows
+            if title_el is not None:
+                bold_label(soup, title_el)
+                box.unwrap()
+            continue
+        if title_el is not None:
+            title_el.decompose()
+        for x in body:
+            x.attrs = {}
+        body[0].insert_before(marker(soup, EX_START + title.replace('"', "'") + "\u27e7"))
+        body[-1].insert_after(marker(soup, BOX_END))
+        box.unwrap()
+
+
 def mark_examples(soup):
     """Wrap runs of example blockquotes (introduced by a label) in markers."""
+    mark_example_boxes(soup)
     done = set()
     for el in list(soup.find_all(["p", "blockquote"])):
         if id(el) in done or el.parent is None or not is_label(el):
@@ -251,26 +276,27 @@ def set_heading_number(h, old_id, new_id):
 
 
 def renumber_headings(soup, log):
-    """R11.5.8-17 -> R11.5.7-16; R12 and R30 duplicate numbers and hierarchy."""
+    """Corrections still needed in the 2023 update (2.3).
+
+    R12: the source has two rules numbered R12.3 and the first sits one level too deep.
+    R33: R33.1.2 and R33.3.1 are one heading level too high.
+    (R11.5, R23 and R30 were fixed upstream in 2.3, so nothing is done for them.)
+    """
     rule = None
-    sub = None
     seen_r12_3 = 0
     r12_mode = None
-    seen_r30_1_3 = 0
     changes = []
     for h in soup.find_all(["h3", "h4", "h5"]):
         oid = h.get("id")
         if not oid:
             continue
         if h.name == "h3":
-            rule, sub = oid, None
+            rule = oid
             continue
-        if h.name == "h4":
-            sub = oid
         new = oid
-        m = re.fullmatch(r"r11-5-(\d+)", oid)
-        if rule == "r11" and m and int(m.group(1)) >= 8:
-            new = f"r11-5-{int(m.group(1)) - 1}"
+        if rule == "r33" and oid in ("r33-1-2", "r33-3-1") and h.name == "h4":
+            h.name = "h5"                   # sub-rule of R33.1 / R33.3, not a peer
+            log["levels"] += 1
         elif rule == "r12":
             if oid == "r12-3":
                 seen_r12_3 += 1
@@ -285,13 +311,6 @@ def renumber_headings(soup, log):
                 new = oid if r12_mode == "intermediate" else oid.replace("r12-3", "r12-4", 1)
             elif oid.startswith("r12-4"):
                 new = oid.replace("r12-4", "r12-5", 1)
-        elif rule == "r30":
-            if oid == "r30-1-3":
-                seen_r30_1_3 += 1
-                if seen_r30_1_3 == 2:
-                    new = "r30-1-4"
-            elif sub == "r30-3" and oid in ("r30-2-2", "r30-2-3", "r30-2-4"):
-                new = oid.replace("r30-2", "r30-3", 1)
         if new != oid:
             h["id"] = new
             if not set_heading_number(h, oid, new):
@@ -310,7 +329,6 @@ LINK_FIXES = {  # old target in the source -> new target
 }
 
 TYPO_FIXES = [
-    ("inLEXIS", "in LEXIS"),
     ("the the first word", "the first word"),
     ("Ind. Admin. Code Code x-x-x", "Ind. Admin. Code x-x-x"),
 ]
@@ -384,15 +402,30 @@ def main():
             parents.append(h.parent)
 
     warnings, seen_ids = [], set()
-    SELF = "https://indigobook.github.io/versions/indigobook-2.0.html#"
+    SELF = re.compile(r"^https?://indigobook\.github\.io/versions/indigobook-[^#]*\.html#")
     for a in soup.find_all("a", href=True):
-        if a["href"].startswith(SELF):
-            a["href"] = "#" + a["href"][len(SELF):]
+        m = SELF.match(a["href"])
+        if m:
+            a["href"] = "#" + a["href"][m.end():]
     for sp in soup.find_all("span", class_="wide-space"):
         sp.replace_with(NavigableString(" "))
-    fixlog = {"promoted": 0, "renumbered": 0, "links": 0, "typos": set(), "warnings": warnings}
+    fixlog = {"levels": 0, "promoted": 0, "renumbered": 0, "links": 0, "typos": set(), "warnings": warnings}
     renumber_headings(soup, fixlog)
     fix_links_and_typos(soup, fixlog)
+    # trailing <br>/spaces inside italics (e.g. the last R11.2 example) break Markdown emphasis
+    for e in soup.find_all(["em", "i"]):
+        while e.contents and (
+            getattr(e.contents[-1], "name", None) == "br"
+            or (isinstance(e.contents[-1], NavigableString) and not str(e.contents[-1]).strip())
+        ):
+            e.contents[-1].extract()
+    # a heading that is italic from end to end (R11.5.7 in 2.3) is a source formatting slip
+    for h in soup.find_all(re.compile(r"^h[1-6]$")):
+        outer = [e for e in h.find_all(["em", "i"]) if e.find_parent(["em", "i"]) is None]
+        if outer and sum(len(e.get_text()) for e in outer) >= len(h.get_text().strip()) - 2:
+            for e in h.find_all(["em", "i"]):
+                e.unwrap()
+            fixlog["italic_headings"] = fixlog.get("italic_headings", 0) + 1
     mark_inklings(soup)
     mark_examples(soup)
     prepare_headings(soup, seen_ids, warnings)
@@ -461,7 +494,7 @@ def main():
         "Use the search box above, or browse by Part in the sidebar. "
         "Created by Tanya Thomas, Librarian, Rasmussen University\n\n"
         + note
-        + re.sub(r"(?m)^## Manifest[ \t]*$", "## Manifest for Indigo Book 2.0", "\n\n".join(front), count=1) + "\n"
+        + re.sub(r"(?m)^## Manifest[ \t]*$", "## Manifest for Indigo Book 2.0 (with 2023 updates)", "\n\n".join(front), count=1) + "\n"
     )
     files.insert(0, ("home", docs / "index.md", "Home", home))
     if changes_file.exists():
@@ -544,7 +577,7 @@ def main():
     print(f"Tables found: {len(tabs)} of 20", "(missing: %s)" % sorted(set(range(1, 21)) - tabs) if tabs != set(range(1, 21)) else "")
     print(f"Indigo Inkling boxes converted: {counts['inklings']}")
     print(f"Example blocks converted: {counts['examples']}")
-    print(f"Corrections applied: {fixlog['renumbered']} headings renumbered, {fixlog['promoted']} heading level fixed, "
+    print(f"Corrections applied: {fixlog['renumbered']} headings renumbered, {fixlog['promoted'] + fixlog['levels']} heading levels fixed, "
           f"{fixlog['links']} cross-references updated, {len(fixlog['typos'])} typo fixes")
     if bad_links:
         print(f"\n{len(bad_links)} cross-references point to an anchor that was not found:")
