@@ -25,7 +25,7 @@ This Indigo Book (3.0) is a searchable, navigable edition of *The Indigo Book: A
 
     A few rule numbers and cross-references were corrected in this edition. See [Corrections to the published 2.0](changes.md).
 
-## Manifest for Indigo Book, Second Edition (with 2023 updates)
+## Manifest for Indigo Book 2.0 (with 2023 updates)
 
 ### Status
 
@@ -74,3 +74,4 @@ In that spirit, we hope you will take *The Indigo Book*, use it, enjoy it, and c
 
 Professor Jennifer Murphy Romig  
 Emory University School of Law
+

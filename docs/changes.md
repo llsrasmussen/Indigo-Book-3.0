@@ -1,6 +1,6 @@
 # Corrections to the published 2.0 (2023 update)
 
-This edition is built from the 2023 update of The Indigo Book 2.0 (published Aug. 21, 2023). We checked it against the corrections we compiled from the Aug. 31, 2022 release. The 2023 update fixes five of those problems. The corrections below are applied on this site and have been suggested to the source owner.
+This edition is built from the 2023 update of The Indigo Book 2.0 (published Aug. 21, 2023). We checked it against the corrections we compiled from the Aug. 31, 2022 release. The corrections below are applied on this site and have been suggested to the source owner.
 
 ## R12 Court and Year: duplicated R12.3
 
@@ -55,19 +55,6 @@ The references to R30.2, R30.3 and R30.4 in R30.1.1 and the Student-written mate
 ## Question for the source owner: R33.6.2 has no title
 
 The heading for R33.6.2 reads only “R33.6.2”, with no title, unlike R33.6.1, R33.6.3 and R33.6.4. The paragraph under it covers citing just the root URL when the full URL is too long. We left the heading as it is, because only the owner knows the intended title.
-
-## Already fixed in the 2023 update
-
-These problems in the Aug. 31, 2022 release no longer need action.
-
-| Where | 2022 release | 2023 update |
-| --- | --- | --- |
-| R11.5 | R11.5.6 is followed by R11.5.8, with no R11.5.7. | New rule R11.5.7 Procedural phrases fills the gap. R11.5.8 to R11.5.17 keep their numbers. |
-| R23 | R23.1 is followed by R23.3 and R23.4. | State Constitutions is R23.2 and Short Forms is R23.3. |
-| R30.1 | R30.1.3 appears twice. | The second is R30.1.4. |
-| R30.3 | Three rules under Journal Titles are numbered R30.2.2 to R30.2.4. | They are R30.3.2 to R30.3.4. |
-| R12.5.1 heading | “Pending cases inLEXIS and Westlaw...” | “Pending cases in LEXIS and Westlaw...” |
-| R16.1.2 | The heading had no anchor, so it could not be linked. | The heading has the anchor `#r16-1-2`. |
 
 ## Effect on existing links and citations
 
