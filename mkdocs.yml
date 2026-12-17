@@ -8,20 +8,20 @@ theme:
   name: material
   palette:
     - scheme: default
-      primary: indigo
+      primary: custom
       accent: amber
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate
-      primary: indigo
+      primary: custom
       accent: amber
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
   features:
-    - navigation.tabs        # top-level tabs for A / B / C ... parts
     - navigation.sections    # expandable groups in the sidebar
+    - toc.integrate          # rules tree sits in the LEFT sidebar under the current Part
     - navigation.top         # "back to top" button
     - navigation.tracking    # updates URL hash as you scroll
     - toc.follow
@@ -31,13 +31,41 @@ theme:
 
 nav:
   - Home: index.md
-  - "A. Background Rules": background-rules.md
-  - "B. Cases": cases.md
-  # As you add more parts, add a line here, e.g.:
-  # - "C. Statutes & Regulations": statutes.md
-  # - "Tables":
-  #     - "T1 Federal Materials": tables/t1-federal.md
-  #     - "T3 U.S. States": tables/t3-states.md
+  - "A. Background Rules": a-background-rules.md
+  - "B. Cases": b-cases.md
+  - "C. Statutes, Rules & Regulations": c-statutes-rules-regulations.md
+  - "D. Court & Litigation Documents": d-court-litigation-documents.md
+  - "E. Books & Non-Periodicals": e-books-non-periodicals.md
+  - "F. Journals, Magazines & Newspapers": f-journals-magazines-newspapers.md
+  - "G. Internet Sources": g-internet-sources.md
+  - "I. Codicil": i-codicil.md
+  - "J. Acknowledgments": j-acknowledgments.md
+  - "Tables":
+      - "Overview": tables/index.md
+      - "T1 Federal Materials": tables/t1.md
+      - "T2 Federal Administrative and Executive Materials": tables/t2.md
+      - "T3 U.S. States and Other Jurisdictions": tables/t3.md
+      - "T4 Required Abbreviations for Services": tables/t4.md
+      - "T5 Required Abbreviations for Legislative Documents": tables/t5.md
+      - "T6. Required Abbreviations for Treaty Sources": tables/t6.md
+      - "T7. Required Abbreviations for Arbitral Reporters": tables/t7.md
+      - "T8. Required Abbreviations for Intergovernmental Organizations": tables/t8.md
+      - "T9. Required Abbreviations for Court Names": tables/t9.md
+      - "T10. Required Abbreviations for Titles of Judges and Officials": tables/t10.md
+      - "T11. Required Abbreviations for Case Names in Citations, Periodical Titles, and Institutional Authors (Common Words)": tables/t11.md
+      - "T12. Required Abbreviations for Geographical Terms": tables/t12.md
+      - "T13. Required Abbreviations for Document Subdivisions": tables/t13.md
+      - "T14. Required Abbreviations for Explanatory Phrases": tables/t14.md
+      - "T15. Required Abbreviations for Institutional Names in Periodical Titles": tables/t15.md
+      - "T16. Required Abbreviations for Publishing Terms": tables/t16.md
+      - "T17. Required Abbreviations for Month Names": tables/t17.md
+      - "T18. Abbreviations for Litigation Documents": tables/t18.md
+      - "T19 Cross-References for Academic Legal Documents": tables/t19.md
+      - "T20 Table of Citation Guides": tables/t20.md
+  - "Corrections to the published 2.0": changes.md
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
   - admonition            # powers the "Indigo Inkling" callout boxes
@@ -49,6 +77,12 @@ markdown_extensions:
   - md_in_html
   - toc:
       permalink: true      # adds a clickable # link next to every heading
+      toc_depth: 3         # sidebar shows Rule and sub-rule (R11, R11.1); raise to 4 to add R11.1.1
 
 plugins:
   - search                 # full-text search index, built automatically
+
+validation:
+  links:
+    anchors: warn
+    unrecognized_links: warn
