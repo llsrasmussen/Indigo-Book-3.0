@@ -37,7 +37,7 @@ nav:
   - "E. Books & Non-Periodicals": e-books-non-periodicals.md
   - "F. Journals, Magazines & Newspapers": f-journals-magazines-newspapers.md
   - "G. Internet Sources": g-internet-sources.md
-   - "H. Tables":
+   -"H. Tables":
       - "Overview": tables/index.md
       - "T1 Federal Materials": tables/t1.md
       - "T2 Federal Administrative and Executive Materials": tables/t2.md
@@ -59,7 +59,7 @@ nav:
       - "T18. Abbreviations for Litigation Documents": tables/t18.md
       - "T19 Cross-References for Academic Legal Documents": tables/t19.md
       - "T20 Table of Citation Guides": tables/t20.md
-   - "I. Codicil": i-codicil.md
+   -"I. Codicil": i-codicil.md
   - "J. Acknowledgments": j-acknowledgments.md
   - "Corrections to the published 2.0": changes.md
 
