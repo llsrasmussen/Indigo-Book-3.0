@@ -1,8 +1,7 @@
-site_name: The Indigo Book — Explorer
-site_description: A searchable, navigable edition of The Indigo Book (2d ed. 2021), a free citation manual.
+site_name: The Indigo Book 
+site_description: A searchable, navigable edition of The Indigo Book (2d ed. 2023), a free citation manual.
 site_author: Public.Resource.Org (content) — site built with MkDocs Material
-# Once you have a GitHub Pages URL, set it here so internal links resolve correctly:
-# site_url: https://YOUR-GITHUB-USERNAME.github.io/indigo-book-site/
+# site_url: https://llsrasmussen.github.io/Indigo-Book-2.2
 
 theme:
   name: material
