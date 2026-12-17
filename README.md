@@ -1,4 +1,4 @@
-# Indigo Book Explorer
+# Indigo Book 3.0
 
 A MkDocs Material site: sidebar navigation, instant search, dark mode, and mobile support, generated from Markdown files.
 
@@ -26,7 +26,7 @@ Edit a `.md` file in `docs/`, then commit and push. The workflow in `.github/wor
 ## Handoff notes 
 
 - Owners of the GitHub organization/repository: Library & Learning Services, Rasmussen University part of American Public University System
-- Where the site is published: [https://llsrasmussen.github.io/Indigo-Book-2.2/]
+- Where the site is published: [https://llsrasmussen.github.io/Indigo-Book-3.0/]
 - Source of the text and edition used: The Indigo Book: A Manual of Legal Citation (Christopher Sprigman & Jennifer Romig et al. eds., Public.Resource.Org 2d ed. 2022) at https://indigobook.github.io/versions/indigobook-2.0.
 - Last reviewed against the original: 12/17/2026
 
