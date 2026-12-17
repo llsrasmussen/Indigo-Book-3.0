@@ -489,12 +489,12 @@ def main():
         if changes_file.exists() else ""
     )
     home = (
-        cover
-        + "# Indigo Book 3.0\n\n"
+        "# Indigo Book 3.0\n\n"
         "This Indigo Book (3.0) is a searchable, navigable edition of *The Indigo Book: A Manual of Legal Citation*. "
         "Use the search box above, or browse by Part in the sidebar. "
         "Created by Tanya Thomas, Librarian, Rasmussen University\n\n"
         + note
+        + cover                      # cover art follows the explanatory text
         + re.sub(r"(?m)^## Manifest[ \t]*$", "## Manifest for Indigo Book 2.0 (with 2023 updates)", "\n\n".join(front), count=1) + "\n"
     )
     files.insert(0, ("home", docs / "index.md", "Home", home))

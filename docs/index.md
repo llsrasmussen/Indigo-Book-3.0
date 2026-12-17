@@ -1,3 +1,11 @@
+# Indigo Book 3.0
+
+This Indigo Book (3.0) is a searchable, navigable edition of *The Indigo Book: A Manual of Legal Citation*. Use the search box above, or browse by Part in the sidebar. Created by Tanya Thomas, Librarian, Rasmussen University
+
+!!! note "Numbering differs from the published 2.0"
+
+    A few rule numbers and cross-references were corrected in this edition. See [Corrections to the published 2.0](changes.md).
+
 <div class="cover">
 <h1><span class="display">The Indigo Book</span></h1>
 <h1><span class="small-display">Second Edition</span></h1>
@@ -16,14 +24,6 @@
 <p style="line-height: 120%;" class="subwarn">Not affiliated with or authorized by<br />
 The Bluebook® A Uniform System of Citation®</p>
 </div>
-
-# Indigo Book 3.0
-
-This Indigo Book (3.0) is a searchable, navigable edition of *The Indigo Book: A Manual of Legal Citation*. Use the search box above, or browse by Part in the sidebar. Created by Tanya Thomas, Librarian, Rasmussen University
-
-!!! note "Numbering differs from the published 2.0"
-
-    A few rule numbers and cross-references were corrected in this edition. See [Corrections to the published 2.0](changes.md).
 
 ## Manifest for Indigo Book 2.0 (with 2023 updates)
 
