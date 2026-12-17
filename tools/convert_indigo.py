@@ -489,8 +489,8 @@ def main():
     )
     home = (
         cover
-        + "# Indigo Book 2.2\n\n"
-        "This Indigo Book (2.2) is a searchable, navigable edition of *The Indigo Book: A Manual of Legal Citation*. "
+        + "# Indigo Book 3.0\n\n"
+        "This Indigo Book (3.0) is a searchable, navigable edition of *The Indigo Book: A Manual of Legal Citation*. "
         "Use the search box above, or browse by Part in the sidebar. "
         "Created by Tanya Thomas, Librarian, Rasmussen University\n\n"
         + note
@@ -547,18 +547,23 @@ def main():
         path.write_text(rewrite(path, md).replace("\r\n", "\n"), encoding="utf-8")
 
     # nav
+    tables_nav = []
     nav = ["nav:", "  - Home: index.md"]
     tables = []
     for kind, path, title, _ in files:
         rel = path.relative_to(docs).as_posix()
         if kind == "part":
-            nav.append(f'  - "{nav_label(title)}": {rel}')
+            label = nav_label(title)
+            if tables_nav and label.startswith("I. "):
+                nav += tables_nav          # "H. Tables" sits between G and I
+                tables_nav = []
+            nav.append(f'  - "{label}": {rel}')
         elif kind in ("tables-index", "table"):
             tables.append((kind, rel, title))
-    if tables:
-        nav.append('  - "Tables":')
-        for kind, rel, title in tables:
-            nav.append(f'      - "{nav_label(title)}": {rel}')
+            if not tables_nav:
+                tables_nav = ['  - "H. Tables":']
+            tables_nav.append(f'      - "{nav_label(title)}": {rel}')
+    nav += tables_nav                      # only if there was no Part I
     for kind, path, title, _ in files:
         if kind == "extra":
             nav.append(f'  - "{nav_label(title)}": {path.relative_to(docs).as_posix()}')

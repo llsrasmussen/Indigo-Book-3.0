@@ -1,6 +1,6 @@
 # Corrections to the published 2.0 (2023 update)
 
-This edition is built from the 2023 update of The Indigo Book 2.0 (published Aug. 21, 2023). We checked it against the corrections we compiled from the Aug. 31, 2022 release. The 2023 update fixes five of those problems. The corrections below are applied on this site and have been suggested to the source owner.
+This edition is built from the 2023 update of The Indigo Book 2.0 (published Aug. 21, 2023). We checked it against the corrections we compiled from the Aug. 31, 2022 release. The corrections below are applied on this site and have been suggested to the source owner.
 
 ## R12 Court and Year: duplicated R12.3
 
