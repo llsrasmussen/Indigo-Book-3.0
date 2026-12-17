@@ -470,7 +470,8 @@ def main():
         if "tables" in low and re.search(r"^##\s+T\d+", md, re.M):
             chunks = re.split(r"(?m)^(?=##\s+T\d+)", md)
             intro = chunks[0]
-            files.append(("tables-index", docs / "tables" / "index.md", "Overview", intro))
+            if re.sub(r"(?m)^#.*$|^---\s*$", "", intro).strip():     # skip an overview that is only a heading
+                files.append(("tables-index", docs / "tables" / "index.md", "Overview", intro))
             for ch in chunks[1:]:
                 num = re.match(r"##\s+T(\d+)", ch).group(1)
                 body = shift_headings(ch, -1)
