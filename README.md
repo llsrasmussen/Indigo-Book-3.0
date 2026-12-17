@@ -23,12 +23,12 @@ Running the converter replaces everything in `docs/`, so do it before you make h
 
 Edit a `.md` file in `docs/`, then commit and push. The workflow in `.github/workflows/deploy.yml` republishes on every push to `main`. A new Part or table group is a new `.md` file plus one line under `nav:` in `mkdocs.yml`.
 
-## Handoff notes (fill these in)
+## Handoff notes 
 
-- Owners of the GitHub organization/repository: _______
-- Where the site is published: _______
-- Source of the text and edition used: _______
-- Last reviewed against the original: _______
+- Owners of the GitHub organization/repository: Library & Learning Services, Rasmussen University part of American Public University System
+- Where the site is published: [https://llsrasmussen.github.io/Indigo-Book-2.2/]
+- Source of the text and edition used: The Indigo Book: A Manual of Legal Citation (Christopher Sprigman & Jennifer Romig et al. eds., Public.Resource.Org 2d ed. 2022) at https://indigobook.github.io/versions/indigobook-2.0.
+- Last reviewed against the original: 12/17/2026
 
 ## Content license
 
